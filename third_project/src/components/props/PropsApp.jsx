@@ -1,8 +1,12 @@
+import ComponentA from "./ComponentA"
+import Home from "./Home"
+
 let PropsApp = () => {
     return(
         <div>
-            Props App 
-
+            <h1>Props App</h1>
+            {/* <Home/> */}
+            <ComponentA/>
         </div>
     )
 }

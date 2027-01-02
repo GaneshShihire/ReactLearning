@@ -8,7 +8,6 @@ let App=()=>{
             <h1>App Component</h1>
             {/* <StateApp></StateApp> */}
             <PropsApp/>
-           
         </div>
 
     )
